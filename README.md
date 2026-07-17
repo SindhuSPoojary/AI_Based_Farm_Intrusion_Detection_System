@@ -1,4 +1,3 @@
-# Farm Security System - Interview Guide
 
 ## Project Overview
 
